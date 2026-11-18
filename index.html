@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ПСК Челик Смедерево | Планинарско спортско друштво</title>
+  <meta name="description" content="ПСК Челик Смедерево – планинарско спортско оријентиринг друштво. Планинарење, високогорство, оријентиринг, алпинизам и акције у природи. Планине су наш живот!">
+  <meta name="keywords" content="ПСК Челик Смедерево, планинарење, оријентиринг, високогорство, алпинизам, Смедерево, планинарске акције">
+  <meta name="author" content="ПСК Челик Смедерево">
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ПСК Челик Смедерево | Планине су наш живот!">
+  <meta property="og:description" content="Постани део наше планинарске породице! Прегледајте предстојеће акције, активности и галерију друштва ПСК Челик Смедерево.">
+  <meta property="og:locale" content="sr_RS">
+
+  <!-- Google Fonts са пуном подршком за српску ћирилицу -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= ХЕДЕР И НАВИГАЦИЈА ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <!-- Лого -->
+      <a href="#pocetna" class="brand-logo" aria-label="ПСК Челик Смедерево - Почетна">
+        <svg class="logo-svg" viewBox="0 0 84 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M6 37L26 11L39 27L52 8L78 37H6Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+          <path d="M18 37L31 20L41 32L53 15L68 37" fill="currentColor" fill-opacity="0.16"/>
+          <path d="M21 17.5L26 11L31.5 18L26.5 16L21 17.5Z" fill="currentColor"/>
+          <path d="M46.5 16L52 8L58.5 16.5L52.5 14L46.5 16Z" fill="currentColor"/>
+          <path d="M4 37H80" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-title">ПСК ЧЕЛИК</span>
+          <span class="brand-subtitle">СМЕДЕРЕВО</span>
+        </div>
+      </a>
+
+      <!-- Главна навигација -->
+      <nav class="main-nav" id="mainNav" aria-label="Главна навигација">
+        <ul class="nav-list">
+          <li><a href="#pocetna" class="nav-link active">Почетна</a></li>
+          <li><a href="#o-nama" class="nav-link">О нама</a></li>
+          <li><a href="#akcije" class="nav-link">Акције</a></li>
+          <li><a href="#aktivnosti" class="nav-link">Активности</a></li>
+          <li><a href="#galerija" class="nav-link">Галерија</a></li>
+          <li><a href="#clanstvo" class="nav-link">Чланство</a></li>
+          <li><a href="#kontakt" class="nav-link">Контакт</a></li>
+        </ul>
+
+        <!-- Мобилни друштвени линкови унутар менија -->
+        <div class="mobile-nav-extras">
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Фејсбук">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Инстаграм">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Јутјуб">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.8 12 4.8 12 4.8s-5.93 0-7.64.45A2.75 2.75 0 0 0 2.42 7.19C1.97 8.9 1.97 12 1.97 12s0 3.1.45 4.81a2.75 2.75 0 0 0 1.94 1.94c1.71.45 7.64.45 7.64.45s5.93 0 7.64-.45a2.75 2.75 0 0 0 1.94-1.94c.45-1.71.45-4.81.45-4.81s0-3.1-.45-4.81zM10 15.2V8.8l5.5 3.2-5.5 3.2z"/></svg>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Десне акције у хедеру (друштвене мреже + претрага + хамбургер) -->
+      <div class="header-actions">
+        <div class="social-links desktop-only">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Фејсбук">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Инстаграм">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Јутјуб">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.8 12 4.8 12 4.8s-5.93 0-7.64.45A2.75 2.75 0 0 0 2.42 7.19C1.97 8.9 1.97 12 1.97 12s0 3.1.45 4.81a2.75 2.75 0 0 0 1.94 1.94c1.71.45 7.64.45 7.64.45s5.93 0 7.64-.45a2.75 2.75 0 0 0 1.94-1.94c.45-1.71.45-4.81.45-4.81s0-3.1-.45-4.81zM10 15.2V8.8l5.5 3.2-5.5 3.2z"/></svg>
+          </a>
+        </div>
+
+        <button type="button" class="search-toggle-btn" id="searchToggleBtn" aria-label="Претражи акције и активности">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"/>
+            <path d="M20 20l-3.8-3.8"/>
+          </svg>
+        </button>
+
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Отвори мени" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ХЕРО СЕКЦИЈА ================= -->
+    <section class="hero-section" id="pocetna">
+      <div class="hero-bg">
+        <img
+          src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1800&q=85"
+          alt="Планинари на врху планине са погледом на планинске венце"
+          class="hero-img"
+          data-fallback="hero"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text-box">
+          <h1 class="hero-title">ПСК Челик<br>Смедерево</h1>
+          <p class="hero-subtitle">Планине су наш живот!</p>
+          <a href="#clanstvo" class="btn btn-hero">
+            <svg class="btn-mountain-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3 19h18l-6.5-10-4 6-2.5-3.5L3 19z"/>
+            </svg>
+            <span>Придружи нам се</span>
+            <span class="arrow-shift" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <a href="#akcije" class="hero-scroll-indicator" aria-label="Скролуј до предстојећих акција">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 5v14M5 13l7 7 7-7"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- ================= ПРЕДСТОЈЕЋЕ АКЦИЈЕ ================= -->
+    <section class="section actions-section" id="akcije">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-title-group">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 28 24" fill="currentColor">
+                <path d="M2 20L10.5 6L16.5 15L20 9.5L26 20H2Z"/>
+              </svg>
+            </span>
+            <h2 class="section-title">Предстојеће акције</h2>
+          </div>
+
+          <a href="#akcije" class="section-link" id="viewAllActionsBtn">
+            <span>Погледај све акције</span>
+            <span class="arrow-shift" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <!-- Динамички генерисане картице путем JavaScript-а -->
+        <div class="actions-grid" id="actionsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ================= НАШЕ АКТИВНОСТИ ================= -->
+    <section class="section activities-section" id="aktivnosti">
+      <!-- Декоративна позадина планина и шуме -->
+      <div class="activities-bg-decor" aria-hidden="true">
+        <svg viewBox="0 0 1440 320" preserveAspectRatio="none">
+          <path fill="#dff0fc" d="M0,256L120,210L240,240L420,145L580,220L760,120L960,210L1160,95L1320,175L1440,120L1440,320L0,320Z"/>
+          <path fill="#cce6fa" fill-opacity="0.7" d="M0,290L180,235L350,265L540,195L720,250L920,160L1120,230L1280,150L1440,200L1440,320L0,320Z"/>
+          <!-- Силуете четинара -->
+          <g fill="#5fa8d9" fill-opacity="0.28">
+            <polygon points="940,290 956,220 972,290"/>
+            <polygon points="980,290 1002,190 1024,290"/>
+            <polygon points="1030,290 1048,215 1066,290"/>
+            <polygon points="1095,290 1120,170 1145,290"/>
+            <polygon points="1165,290 1185,205 1205,290"/>
+            <polygon points="1220,290 1250,150 1280,290"/>
+            <polygon points="1290,290 1315,195 1340,290"/>
+            <polygon points="1355,290 1385,165 1415,290"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container relative-z">
+        <div class="section-header reveal">
+          <div class="section-title-group">
+            <span class="section-icon section-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <polygon points="14.8,9.2 13,13 9.2,14.8 11,11" fill="currentColor" stroke="none"/>
+              </svg>
+            </span>
+            <h2 class="section-title">Наше активности</h2>
+          </div>
+        </div>
+
+        <div class="activities-grid">
+          <!-- 1. Оријентиринг -->
+          <button type="button" class="activity-item reveal" data-activity="Оријентиринг">
+            <div class="activity-circle">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="3.2"/>
+                <circle cx="32" cy="32" r="14" stroke="currentColor" stroke-width="1.6" stroke-dasharray="3 3"/>
+                <path d="M32 10V15M32 49V54M10 32H15M49 32H54" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+                <polygon points="39,25 34.5,34.5 25,39 29.5,29.5" fill="currentColor"/>
+                <circle cx="32" cy="32" r="2.2" fill="#c7e5fb"/>
+              </svg>
+            </div>
+            <h3 class="activity-name">Оријентиринг</h3>
+          </button>
+
+          <!-- 2. Високогорство -->
+          <button type="button" class="activity-item reveal" data-activity="Високогорство">
+            <div class="activity-circle">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M8 48L23 21L33 36L43 16L56 48H8Z" fill="currentColor"/>
+                <path d="M23 21L27 29L23.5 27L19.5 29L23 21Z" fill="#c7e5fb"/>
+                <path d="M43 16L48 26L43.5 23.5L39 26L43 16Z" fill="#c7e5fb"/>
+                <path d="M4 50H60" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="activity-name">Високогорство</h3>
+          </button>
+
+          <!-- 3. Планинарење -->
+          <button type="button" class="activity-item reveal" data-activity="Планинарење">
+            <div class="activity-circle">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="34" cy="14" r="4.5" fill="currentColor"/>
+                <path d="M22 25L27 23L31 35L23 50" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M31 24L37 33L43 50" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M25 23H35L41 31" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="20" y="22" width="7" height="12" rx="3" fill="currentColor"/>
+                <path d="M43 27L47 52" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="activity-name">Планинарење</h3>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ГАЛЕРИЈА ================= -->
+    <section class="section gallery-section" id="galerija">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-title-group">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M9 4L7.2 6H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3.2L15 4H9zm3 13a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/>
+              </svg>
+            </span>
+            <h2 class="section-title">Галерија</h2>
+          </div>
+
+          <button type="button" class="section-link section-link-btn" id="openGalleryFirstBtn">
+            <span>Погледај још фотографија</span>
+            <span class="arrow-shift" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item reveal" data-index="0" tabindex="0" role="button" aria-label="Отвори фотографију: Планинари на планинском врху">
+            <img
+              src="https://images.unsplash.com/photo-1501555088652-021faa106b9b?auto=format&fit=crop&w=900&q=80"
+              alt="Планинари на планинском врху са погледом на долину"
+              loading="lazy"
+              data-fallback="gallery-0"
+            >
+            <figcaption class="gallery-caption">Планинари на планинском врху</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-index="1" tabindex="0" role="button" aria-label="Отвори фотографију: Планински пејзаж">
+            <img
+              src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80"
+              alt="Зелени планински пејзаж са шумама и реком"
+              loading="lazy"
+              data-fallback="gallery-1"
+            >
+            <figcaption class="gallery-caption">Планински пејзаж</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-index="2" tabindex="0" role="button" aria-label="Отвори фотографију: Групна фотографија чланова друштва">
+            <img
+              src="https://images.unsplash.com/photo-1533240332313-0db49b459ad6?auto=format&fit=crop&w=900&q=80"
+              alt="Групна фотографија чланова планинарског друштва на стази"
+              loading="lazy"
+              data-fallback="gallery-2"
+            >
+            <figcaption class="gallery-caption">Групна фотографија чланова друштва</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-index="3" tabindex="0" role="button" aria-label="Отвори фотографију: Такмичари оријентиринга">
+            <img
+              src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80"
+              alt="Такмичари оријентиринга на шумском терену"
+              loading="lazy"
+              data-fallback="gallery-3"
+            >
+            <figcaption class="gallery-caption">Такмичари оријентиринга</figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-index="4" tabindex="0" role="button" aria-label="Отвори фотографију: Алпинизам">
+            <img
+              src="https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=900&q=80"
+              alt="Алпинизам и успон уз планинску стену"
+              loading="lazy"
+              data-fallback="gallery-4"
+            >
+            <figcaption class="gallery-caption">Алпинизам</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= О НАМА И ЧЛАНСТВО ================= -->
+    <section class="section about-membership-section" id="o-nama">
+      <div class="container">
+        <div class="about-membership-grid">
+          <!-- Лева страна: О нама -->
+          <div class="about-block reveal">
+            <div class="about-photo-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=80"
+                alt="Смедеревска тврђава на обали Дунава – симбол града Смедерева"
+                class="about-photo"
+                loading="lazy"
+                data-fallback="fortress"
+              >
+            </div>
+
+            <div class="about-content">
+              <div class="section-title-group compact">
+                <span class="section-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+                  </svg>
+                </span>
+                <h2 class="section-title">О нама</h2>
+              </div>
+
+              <p class="about-text">
+                Планинарско спортско друштво Челик из Смедерева окупља љубитеље планина, природе и активног живота.
+              </p>
+              <p class="about-text">
+                Вишегодишња традиција, бројне акције и јака дружина чине нас једним од најактивнијих клубова у региону.
+              </p>
+
+              <button type="button" class="btn btn-outline-primary" id="aboutMoreBtn">
+                <span>Сазнај више</span>
+                <span class="arrow-shift" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Десна страна: Чланство -->
+          <div class="membership-card reveal" id="clanstvo">
+            <div class="membership-top">
+              <div class="membership-text-col">
+                <div class="section-title-group compact">
+                  <span class="section-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M11 17l-1.5 1.5a2.1 2.1 0 0 1-3-3L10 12"/>
+                      <path d="M15 13l3.5 3.5a2.1 2.1 0 0 1-3 3L12 16"/>
+                      <path d="M3 7l5-3 4 3 4-3 5 3-3 7H6L3 7z"/>
+                    </svg>
+                  </span>
+                  <h2 class="section-title">Чланство</h2>
+                </div>
+
+                <p class="membership-lead">Постани део наше планинарске породице!</p>
+                <p class="membership-desc">
+                  Прикључи се друштву и заједно са нама откривај лепоте природе.
+                </p>
+
+                <button type="button" class="btn btn-dark" id="membershipBtn">
+                  <svg viewBox="0 0 24 24" fill="currentColor" class="btn-user-icon" aria-hidden="true">
+                    <path d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm0 2c-3.3 0-6 1.8-6 4v1h12v-1c0-2.2-2.7-4-6-4z"/>
+                  </svg>
+                  <span>Како постати члан</span>
+                  <span class="arrow-shift" aria-hidden="true">→</span>
+                </button>
+              </div>
+
+              <!-- Декоративна илустрација планинског врха -->
+              <div class="membership-illustration" aria-hidden="true">
+                <svg viewBox="0 0 220 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M10 135L72 52L108 98L148 28L212 135H10Z" fill="#5da9dd" fill-opacity="0.35"/>
+                  <path d="M148 28L120 75L148 64L176 80L148 28Z" fill="#ffffff" fill-opacity="0.85"/>
+                  <path d="M72 52L50 84L72 76L92 88L72 52Z" fill="#ffffff" fill-opacity="0.75"/>
+                  <path d="M10 135L72 52L108 98L148 28L212 135" stroke="#184e80" stroke-width="2.5" stroke-linejoin="round"/>
+                  <path d="M108 98L148 28L162 135" stroke="#184e80" stroke-width="1.8" stroke-opacity="0.45"/>
+                  <path d="M25 135L72 52L86 135" stroke="#184e80" stroke-width="1.8" stroke-opacity="0.35"/>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Доњи контакт део унутар картице чланства -->
+            <div class="membership-footer" id="kontakt">
+              <div class="contact-info-inline">
+                <button type="button" class="contact-link-trigger" id="openContactModalBtn">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M4 6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2H4zm8 6.5L4.8 8h14.4L12 12.5z"/>
+                  </svg>
+                  <span><strong>Контакт</strong></span>
+                </button>
+                <a href="mailto:psk.celik@gmail.com" class="email-link">psk.celik@gmail.com</a>
+              </div>
+
+              <div class="social-links social-links-dark">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Фејсбук">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Инстаграм">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Јутјуб">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.8 12 4.8 12 4.8s-5.93 0-7.64.45A2.75 2.75 0 0 0 2.42 7.19C1.97 8.9 1.97 12 1.97 12s0 3.1.45 4.81a2.75 2.75 0 0 0 1.94 1.94c1.71.45 7.64.45 7.64.45s5.93 0 7.64-.45a2.75 2.75 0 0 0 1.94-1.94c.45-1.71.45-4.81.45-4.81s0-3.1-.45-4.81zM10 15.2V8.8l5.5 3.2-5.5 3.2z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= ФУТЕР ================= -->
+  <footer class="site-footer">
+    <!-- Декоративне силуете планина и шума -->
+    <div class="footer-decor-bg" aria-hidden="true">
+      <svg viewBox="0 0 1440 180" preserveAspectRatio="none">
+        <path fill="#3885be" fill-opacity="0.22" d="M840,180L980,75L1080,125L1210,40L1350,120L1440,65L1440,180Z"/>
+        <path fill="#0b3a63" fill-opacity="0.55" d="M760,180L890,105L1010,145L1140,70L1280,140L1440,85L1440,180Z"/>
+        <g fill="#061d34">
+          <polygon points="940,180 956,120 972,180"/>
+          <polygon points="985,180 1008,95 1031,180"/>
+          <polygon points="1040,180 1060,115 1080,180"/>
+          <polygon points="1115,180 1142,80 1169,180"/>
+          <polygon points="1180,180 1205,110 1230,180"/>
+          <polygon points="1245,180 1275,75 1305,180"/>
+          <polygon points="1315,180 1340,105 1365,180"/>
+          <polygon points="1375,180 1405,82 1435,180"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="container relative-z">
+      <div class="footer-main">
+        <a href="#pocetna" class="footer-logo" aria-label="ПСК Челик Смедерево">
+          <svg class="logo-svg" viewBox="0 0 84 44" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M6 37L26 11L39 27L52 8L78 37H6Z" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/>
+            <path d="M21 17.5L26 11L31.5 18L26.5 16L21 17.5Z" fill="currentColor"/>
+            <path d="M46.5 16L52 8L58.5 16.5L52.5 14L46.5 16Z" fill="currentColor"/>
+            <path d="M4 37H80" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          </svg>
+          <div class="brand-text">
+            <span class="brand-title">ПСК ЧЕЛИК</span>
+            <span class="brand-subtitle">СМЕДЕРЕВО</span>
+          </div>
+        </a>
+
+        <div class="footer-divider" aria-hidden="true"></div>
+
+        <div class="footer-center">
+          <p class="footer-slogan">Планине су наш живот!</p>
+          <nav class="footer-nav" aria-label="Навигација у подножју">
+            <a href="#pocetna">Почетна</a>
+            <a href="#o-nama">О нама</a>
+            <a href="#akcije">Акције</a>
+            <a href="#aktivnosti">Активности</a>
+            <a href="#galerija">Галерија</a>
+            <a href="#clanstvo">Чланство</a>
+            <a href="#kontakt">Контакт</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 ПСК Челик Смедерево. Сва права задржана.</p>
+
+        <div class="footer-socials">
+          <span>Пратите нас:</span>
+          <div class="social-links social-links-light">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Фејсбук">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Инстаграм">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Јутјуб">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.8 12 4.8 12 4.8s-5.93 0-7.64.45A2.75 2.75 0 0 0 2.42 7.19C1.97 8.9 1.97 12 1.97 12s0 3.1.45 4.81a2.75 2.75 0 0 0 1.94 1.94c1.71.45 7.64.45 7.64.45s5.93 0 7.64-.45a2.75 2.75 0 0 0 1.94-1.94c.45-1.71.45-4.81.45-4.81s0-3.1-.45-4.81zM10 15.2V8.8l5.5 3.2-5.5 3.2z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= ДУГМЕ НАЗАД НА ВРХ ================= -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Назад на врх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- ================= МОДАЛ ЗА ДЕТАЉЕ АКЦИЈЕ ================= -->
+  <div class="modal-backdrop" id="actionModal" role="dialog" aria-modal="true" aria-labelledby="modalActionTitle" hidden>
+    <div class="modal-dialog action-modal-dialog">
+      <button type="button" class="modal-close-btn" id="closeActionModal" aria-label="Затвори прозор">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="modal-hero">
+        <img src="" alt="" id="modalActionImg">
+        <div class="modal-hero-overlay"></div>
+        <div class="modal-hero-badges">
+          <span class="modal-date-pill" id="modalActionDate"></span>
+          <span class="modal-activity-pill" id="modalActionType"></span>
+        </div>
+        <h3 class="modal-hero-title" id="modalActionTitle"></h3>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-description" id="modalActionDesc"></p>
+
+        <div class="modal-meta-grid">
+          <div class="meta-box">
+            <span class="meta-label">Локација</span>
+            <strong class="meta-value" id="modalActionLocation"></strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">Ниво захтевности</span>
+            <strong class="meta-value" id="modalActionDifficulty"></strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">Предвиђено трајање</span>
+            <strong class="meta-value" id="modalActionDuration"></strong>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">Потребна опрема</span>
+            <strong class="meta-value" id="modalActionEquipment"></strong>
+          </div>
+        </div>
+
+        <!-- Форма за пријаву на акцију -->
+        <form class="signup-inline-form" id="actionSignupForm" hidden>
+          <h4>Брза пријава за акцију</h4>
+          <div class="form-row">
+            <input type="text" id="signupName" placeholder="Име и презиме" required>
+            <input type="email" id="signupEmail" placeholder="Имејл адреса" required>
+          </div>
+          <div class="form-row">
+            <input type="tel" id="signupPhone" placeholder="Број телефона" required>
+            <button type="submit" class="btn btn-primary">Пошаљи пријаву</button>
+          </div>
+        </form>
+
+        <div class="signup-feedback" id="actionSignupFeedback" hidden></div>
+
+        <div class="modal-footer-actions">
+          <button type="button" class="btn btn-primary" id="applyActionBtn">Пријави се за акцију</button>
+          <button type="button" class="btn btn-ghost" id="closeActionModalSecondary">Затвори</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= МОДАЛ ЗА ЧЛАНСТВО / О НАМА / КОНТАКТ ================= -->
+  <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle" hidden>
+    <div class="modal-dialog info-modal-dialog">
+      <button type="button" class="modal-close-btn" id="closeInfoModal" aria-label="Затвори прозор">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <div class="info-modal-content" id="infoModalContent"></div>
+    </div>
+  </div>
+
+  <!-- ================= МОДАЛ ЗА ПРЕТРАГУ ================= -->
+  <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle" hidden>
+    <div class="modal-dialog search-modal-dialog">
+      <button type="button" class="modal-close-btn" id="closeSearchModal" aria-label="Затвори претрагу">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <h3 id="searchModalTitle" class="search-modal-title">Претрага акција и активности</h3>
+      <div class="search-input-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7.5"/>
+          <path d="M20 20l-3.8-3.8"/>
+        </svg>
+        <input type="search" id="searchInput" placeholder="Унесите дестинацију или активност (нпр. Тара, оријентиринг, алпинизам)...">
+      </div>
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- ================= LIGHTBOX ГАЛЕРИЈА ================= -->
+  <div class="lightbox-backdrop" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Приказ фотографије" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Затвори галерију">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Претходна фотографија">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 18l-6-6 6-6"/>
+      </svg>
+    </button>
+
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Следећа фотографија">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18l6-6-6-6"/>
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
