@@ -1120,6 +1120,78 @@ textarea:focus-visible {
 .contact-link-trigger:hover {
   color: var(--color-blue-600);
 }
+/* ==========================================================================
+   КОНТАКТ ТРАКА ИЗНАД ФУТЕРА
+   ========================================================================== */
+
+.contact-strip-section {
+  background-color: var(--color-white);
+  padding-block: 36px;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.contact-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+}
+
+.contact-strip-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 12px 24px;
+  position: relative;
+  transition: transform var(--transition-fast);
+}
+
+.contact-strip-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 46px;
+  background-color: var(--color-border-light);
+}
+
+.contact-strip-item:hover {
+  transform: translateY(-2px);
+}
+
+.contact-strip-icon {
+  width: 44px;
+  height: 44px;
+  color: var(--color-blue-500);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-strip-icon svg {
+  width: 36px;
+  height: 36px;
+}
+
+.contact-strip-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.35;
+}
+
+.contact-strip-text strong {
+  font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--color-navy-800);
+}
+
+.contact-strip-text span {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
 
 .email-link {
   font-size: 0.9rem;
@@ -1824,6 +1896,30 @@ textarea:focus-visible {
   .brand-logo-img {
     height: 38px;
     max-width: 190px;
+  }
+
+  .contact-strip-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .contact-strip-item {
+    justify-content: flex-start;
+    padding: 12px 8px;
+  }
+
+  .contact-strip-item:not(:last-child)::after {
+    right: auto;
+    left: 0;
+    top: auto;
+    bottom: -6px;
+    transform: none;
+    width: 100%;
+    height: 1px;
+  }
+
+  .site-header.scrolled .brand-logo-img {
+    height: 42px;
   }
 
   .gallery-grid {
