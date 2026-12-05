@@ -21,8 +21,10 @@
   --color-border-light: #d9eaf8;
 
   /* Типографија (Montserrat + Caveat са подршком за ћирилицу) */
-  --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-script: 'Caveat', cursive;
+  --font-sans:
+    "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  --font-script: "Caveat", cursive;
 
   /* Размаци и распоред */
   --container-max: 1220px;
@@ -117,7 +119,11 @@ ul {
   border-radius: var(--radius-pill);
   font-weight: 700;
   font-size: 0.94rem;
-  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast), color var(--transition-fast);
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast),
+    background-color var(--transition-fast),
+    color var(--transition-fast);
 }
 
 .btn:focus-visible,
@@ -149,7 +155,11 @@ textarea:focus-visible {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--color-navy-700), var(--color-blue-600));
+  background: linear-gradient(
+    135deg,
+    var(--color-navy-700),
+    var(--color-blue-600)
+  );
   color: var(--color-white);
   box-shadow: 0 8px 20px rgba(24, 78, 128, 0.28);
 }
@@ -213,11 +223,18 @@ textarea:focus-visible {
   width: 100%;
   height: var(--header-height);
   z-index: 900;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(239, 247, 254, 0.72) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(239, 247, 254, 0.72) 100%
+  );
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.45);
-  transition: background-color var(--transition-smooth), box-shadow var(--transition-smooth), height var(--transition-fast);
+  transition:
+    background-color var(--transition-smooth),
+    box-shadow var(--transition-smooth),
+    height var(--transition-fast);
 }
 
 .site-header.scrolled {
@@ -254,6 +271,19 @@ textarea:focus-visible {
   line-height: 1.08;
 }
 
+.brand-logo-img {
+  height: 48px;
+  width: auto;
+  max-width: 240px;
+  object-fit: contain;
+  display: block;
+  transition: height var(--transition-fast);
+}
+
+.site-header.scrolled .brand-logo-img {
+  height: 42px;
+}
+
 .brand-title {
   font-weight: 800;
   font-size: 0.98rem;
@@ -285,7 +315,9 @@ textarea:focus-visible {
   font-weight: 600;
   font-size: 0.88rem;
   color: var(--color-navy-900);
-  transition: color var(--transition-fast), background-color var(--transition-fast);
+  transition:
+    color var(--transition-fast),
+    background-color var(--transition-fast);
 }
 
 .nav-link:hover {
@@ -294,7 +326,11 @@ textarea:focus-visible {
 }
 
 .nav-link.active {
-  background: linear-gradient(135deg, var(--color-blue-600), var(--color-blue-500));
+  background: linear-gradient(
+    135deg,
+    var(--color-blue-600),
+    var(--color-blue-500)
+  );
   color: var(--color-white);
   box-shadow: 0 4px 12px rgba(31, 107, 176, 0.28);
 }
@@ -320,7 +356,9 @@ textarea:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: transform var(--transition-fast), background-color var(--transition-fast);
+  transition:
+    transform var(--transition-fast),
+    background-color var(--transition-fast);
 }
 
 .social-btn svg {
@@ -352,7 +390,9 @@ textarea:focus-visible {
   color: var(--color-navy-900);
   background: rgba(255, 255, 255, 0.7);
   border: 1px solid var(--color-border-light);
-  transition: background-color var(--transition-fast), transform var(--transition-fast);
+  transition:
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
 }
 
 .search-toggle-btn svg {
@@ -388,7 +428,9 @@ textarea:focus-visible {
   height: 2.2px;
   background: var(--color-navy-900);
   border-radius: 2px;
-  transition: transform var(--transition-fast), opacity var(--transition-fast);
+  transition:
+    transform var(--transition-fast),
+    opacity var(--transition-fast);
 }
 
 .hamburger-btn.is-open span:nth-child(1) {
@@ -435,8 +477,18 @@ textarea:focus-visible {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(95deg, rgba(6, 28, 51, 0.78) 0%, rgba(9, 39, 69, 0.48) 46%, rgba(9, 39, 69, 0.14) 100%),
-    linear-gradient(180deg, rgba(255, 255, 255, 0.25) 0%, rgba(6, 28, 51, 0.1) 25%, rgba(6, 28, 51, 0.35) 100%);
+    linear-gradient(
+      95deg,
+      rgba(6, 28, 51, 0.78) 0%,
+      rgba(9, 39, 69, 0.48) 46%,
+      rgba(9, 39, 69, 0.14) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.25) 0%,
+      rgba(6, 28, 51, 0.1) 25%,
+      rgba(6, 28, 51, 0.35) 100%
+    );
 }
 
 .hero-content {
@@ -496,7 +548,8 @@ textarea:focus-visible {
 }
 
 @keyframes heroBounce {
-  0%, 100% {
+  0%,
+  100% {
     transform: translate(-50%, 0);
   }
   50% {
@@ -575,7 +628,11 @@ textarea:focus-visible {
    ========================================================================== */
 
 .actions-section {
-  background: linear-gradient(180deg, var(--color-white) 0%, var(--color-blue-50) 100%);
+  background: linear-gradient(
+    180deg,
+    var(--color-white) 0%,
+    var(--color-blue-50) 100%
+  );
   padding-bottom: 48px;
 }
 
@@ -593,7 +650,9 @@ textarea:focus-visible {
   cursor: pointer;
   background: var(--color-navy-900);
   box-shadow: var(--shadow-sm);
-  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+  transition:
+    transform var(--transition-smooth),
+    box-shadow var(--transition-smooth);
   text-align: left;
 }
 
@@ -676,7 +735,9 @@ textarea:focus-visible {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: transform var(--transition-smooth), background-color var(--transition-fast);
+  transition:
+    transform var(--transition-smooth),
+    background-color var(--transition-fast);
 }
 
 .action-type-badge svg {
@@ -764,7 +825,10 @@ textarea:focus-visible {
   font-size: 0.95rem;
   opacity: 0;
   transform: translateX(-6px);
-  transition: opacity var(--transition-fast), transform var(--transition-fast), background-color var(--transition-fast);
+  transition:
+    opacity var(--transition-fast),
+    transform var(--transition-fast),
+    background-color var(--transition-fast);
 }
 
 .action-card:hover .action-open-arrow {
@@ -823,8 +887,13 @@ textarea:focus-visible {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 12px 26px rgba(53, 142, 210, 0.18), inset 0 2px 6px rgba(255, 255, 255, 0.8);
-  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth), background var(--transition-fast);
+  box-shadow:
+    0 12px 26px rgba(53, 142, 210, 0.18),
+    inset 0 2px 6px rgba(255, 255, 255, 0.8);
+  transition:
+    transform var(--transition-smooth),
+    box-shadow var(--transition-smooth),
+    background var(--transition-fast);
 }
 
 .activity-circle svg {
@@ -891,13 +960,19 @@ textarea:focus-visible {
   inset-inline: 0;
   bottom: 0;
   padding: 24px 12px 10px;
-  background: linear-gradient(180deg, transparent 0%, rgba(6, 28, 51, 0.84) 100%);
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(6, 28, 51, 0.84) 100%
+  );
   color: var(--color-white);
   font-size: 0.76rem;
   font-weight: 600;
   opacity: 0;
   transform: translateY(6px);
-  transition: opacity var(--transition-fast), transform var(--transition-fast);
+  transition:
+    opacity var(--transition-fast),
+    transform var(--transition-fast);
 }
 
 .gallery-item:hover img {
@@ -915,7 +990,11 @@ textarea:focus-visible {
    ========================================================================== */
 
 .about-membership-section {
-  background: linear-gradient(180deg, var(--color-white) 0%, var(--color-blue-50) 100%);
+  background: linear-gradient(
+    180deg,
+    var(--color-white) 0%,
+    var(--color-blue-50) 100%
+  );
   padding-top: 24px;
   padding-bottom: 72px;
 }
@@ -1183,7 +1262,11 @@ textarea:focus-visible {
   opacity: 0;
   visibility: hidden;
   transform: translateY(14px);
-  transition: opacity var(--transition-fast), visibility var(--transition-fast), transform var(--transition-fast), background-color var(--transition-fast);
+  transition:
+    opacity var(--transition-fast),
+    visibility var(--transition-fast),
+    transform var(--transition-fast),
+    background-color var(--transition-fast);
 }
 
 .back-to-top svg {
@@ -1250,7 +1333,9 @@ textarea:focus-visible {
   align-items: center;
   justify-content: center;
   box-shadow: 0 4px 12px rgba(6, 28, 51, 0.2);
-  transition: background-color var(--transition-fast), transform var(--transition-fast);
+  transition:
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
 }
 
 .modal-close-btn svg {
@@ -1278,7 +1363,11 @@ textarea:focus-visible {
 .modal-hero-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(6, 28, 51, 0.1) 0%, rgba(6, 28, 51, 0.86) 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(6, 28, 51, 0.1) 0%,
+    rgba(6, 28, 51, 0.86) 100%
+  );
 }
 
 .modal-hero-badges {
@@ -1579,7 +1668,9 @@ textarea:focus-visible {
 .reveal {
   opacity: 0;
   transform: translateY(22px);
-  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .reveal.is-visible {
@@ -1588,13 +1679,23 @@ textarea:focus-visible {
 }
 
 @keyframes modalFadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
 }
 
 @keyframes modalSlideUp {
-  from { opacity: 0; transform: translateY(22px) scale(0.98); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
 }
 
 /* ==========================================================================
@@ -1719,6 +1820,10 @@ textarea:focus-visible {
   .activity-name {
     font-size: 0.86rem;
     text-align: center;
+  }
+  .brand-logo-img {
+    height: 38px;
+    max-width: 190px;
   }
 
   .gallery-grid {
