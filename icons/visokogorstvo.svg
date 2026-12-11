@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="120px" height="120px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 12000 12000"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil2 {fill:#FEFEFE}
+    .fil1 {fill:#092745}
+    .fil0 {fill:url(#id0)}
+   ]]>
+  </style>
+  <radialGradient id="id0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.970414 -0 -0 1 178 0)" cx="6000" cy="6000" r="55985" fx="6000" fy="6000">
+   <stop offset="0" style="stop-opacity:1; stop-color:#E3F4FF"/>
+   <stop offset="0.611765" style="stop-opacity:1; stop-color:#CFEAFE"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#BBE0FD"/>
+  </radialGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <rect class="fil0" width="12000" height="12000" rx="1583" ry="1537"/>
+  <g id="_2288446609776">
+   <rect class="fil1" x="2250" y="8563" width="7500" height="200" rx="82" ry="39"/>
+   <polygon class="fil1" points="6036,6654 4719,4311 2449,8265 9551,8265 7550,3237 "/>
+   <path class="fil2" d="M4719 4311l-904 1574 721 -524 332 258 445 -251 -594 -1057zm2831 -1074l-965 2178 963 -584 745 273 -743 -1867z"/>
+   <path class="fil1" d="M8356 5264l-806 -2027 -1010 2281 101 -43 909 -2052 717 1813 89 28zm-4437 592l-104 29 904 -1574 612 1089 -73 40 -539 -978 -800 1394z"/>
+  </g>
+ </g>
+</svg>

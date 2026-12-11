@@ -114,32 +114,14 @@ const ACTIVITY_DETAILS = {
    ========================================================================== */
 
 function getActivityBadgeSvg(iconType) {
-  switch (iconType) {
-    case "compass":
-      return `
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="9"/>
-          <polygon points="15.8,8.2 13.6,13.6 8.2,15.8 10.4,10.4" fill="currentColor" stroke="none"/>
-        </svg>`;
-    case "hiking":
-      return `
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="13" cy="5" r="2" fill="currentColor" stroke="none"/>
-          <path d="M9 11l3-2 2 4-3 6"/>
-          <path d="M12 9l3 3 2 7"/>
-          <path d="M18 10l1 10"/>
-          <path d="M7 9v4"/>
-        </svg>`;
-    case "alpinism":
-      return `
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M3 20L10 7l4 6 3-4 4 11H3z"/>
-          <circle cx="15" cy="5" r="1.5" fill="currentColor" stroke="none"/>
-          <path d="M14 8l2 2"/>
-        </svg>`;
-    default:
-      return "";
-  }
+  const icons = {
+    compass: { src: 'icons/orijentiring-badge.svg', alt: 'Оријентиринг' },
+    hiking: { src: 'icons/planinarenje-badge.svg', alt: 'Планинарење' },
+    alpinism: { src: 'icons/alpinizam-badge.svg', alt: 'Алпинизам' }
+  };
+
+  const selected = icons[iconType] || icons.compass;
+  return `<img src="${selected.src}" alt="${selected.alt}" class="badge-svg-img">`;
 }
 
 /**

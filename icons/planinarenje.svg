@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="120px" height="120px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 12000 12000"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil1 {fill:#092745}
+    .fil0 {fill:url(#id0)}
+   ]]>
+  </style>
+  <radialGradient id="id0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.970414 -0 -0 1 178 0)" cx="6000" cy="6000" r="55985" fx="6000" fy="6000">
+   <stop offset="0" style="stop-opacity:1; stop-color:#E3F4FF"/>
+   <stop offset="0.611765" style="stop-opacity:1; stop-color:#CFEAFE"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#BBE0FD"/>
+  </radialGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <rect class="fil0" width="12000" height="12000" rx="1583" ry="1537"/>
+  <path class="fil1" d="M6305 2400c430,0 778,349 778,779 0,430 -348,779 -778,779 -431,0 -779,-349 -779,-779 0,-430 348,-779 779,-779zm-654 1574c236,0 445,123 566,309 4,5 7,10 10,16 10,16 19,32 28,49l446 816 1040 -212 -72 -457c-9,-57 29,-110 86,-119l0 0c56,-9 110,30 119,86l74 467c175,18 324,150 356,334 32,188 -67,373 -230,457l540 3399c9,56 -30,110 -87,119l0 0c-56,9 -110,-30 -118,-87l-537 -3374 -1309 268c-151,31 -297,-25 -389,-133 -24,-26 -46,-55 -63,-87l-204 -372 -267 733 943 386c139,47 252,161 293,316l561 2086c69,254 -81,526 -333,605 -251,78 -513,-66 -581,-320l-507 -1886 -1351 -550c-208,-85 -330,-304 -305,-521l18 -338c-77,23 -163,23 -244,-7l-445 -162c-198,-72 -301,-294 -229,-492l581 -1595c73,-199 294,-302 493,-230l444 162c197,72 300,289 232,486 17,-10 35,-20 53,-29 110,-77 244,-123 388,-123zm-1265 2218c-2,4 -3,8 -4,12l4 -12zm770 1868l-879 1320c-146,220 -448,285 -672,146 -224,-138 -287,-431 -142,-650l826 -1241 47 -884c48,124 144,229 274,282l655 267 -26 492c-2,22 -4,44 -8,66 -9,69 -33,139 -75,202z"/>
+ </g>
+</svg>
