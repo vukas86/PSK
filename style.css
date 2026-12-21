@@ -1120,6 +1120,22 @@ textarea:focus-visible {
 .contact-link-trigger:hover {
   color: var(--color-blue-600);
 }
+
+.section-icon-img {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  background: transparent;
+}
+
+.section-icon-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 /* ==========================================================================
    КОНТАКТ ТРАКА ИЗНАД ФУТЕРА
    ========================================================================== */
@@ -1770,6 +1786,56 @@ textarea:focus-visible {
   }
 }
 
+.brand-logo-img {
+  height: 50px;
+  width: auto;
+  max-width: 240px;
+  object-fit: contain;
+  display: block;
+  transition: height var(--transition-fast);
+}
+
+.site-header.scrolled .brand-logo-img {
+  height: 44px;
+}
+
+.section-icon-img {
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  background: transparent;
+}
+
+.section-icon-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.membership-emblem-img {
+  width: 165px;
+  height: 165px;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 10px 22px rgba(9, 39, 69, 0.16));
+  transition: transform var(--transition-smooth);
+}
+
+.membership-card:hover .membership-emblem-img {
+  transform: scale(1.04);
+}
+
+.footer-logo-img {
+  height: 58px;
+  width: auto;
+  max-width: 260px;
+  object-fit: contain;
+  display: block;
+}
+
 /* ==========================================================================
    РЕСПОНЗИВНИ ДИЗАЈН
    ========================================================================== */
@@ -1893,11 +1959,10 @@ textarea:focus-visible {
     font-size: 0.86rem;
     text-align: center;
   }
-  .brand-logo-img {
-    height: 38px;
+   .brand-logo-img {
+    height: 40px;
     max-width: 190px;
   }
-
   .contact-strip-grid {
     grid-template-columns: 1fr;
     gap: 12px;
@@ -1959,6 +2024,9 @@ textarea:focus-visible {
 
   .lightbox-next {
     right: 10px;
+  }
+  .footer-logo-img {
+    height: 48px;
   }
 }
 

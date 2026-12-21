@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="120px" height="120px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 12000 12000"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil1 {fill:#092745}
+    .fil0 {fill:url(#id0)}
+   ]]>
+  </style>
+  <radialGradient id="id0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.970414 -0 -0 1 178 0)" cx="6000" cy="6000" r="55985" fx="6000" fy="6000">
+   <stop offset="0" style="stop-opacity:1; stop-color:#E3F4FF"/>
+   <stop offset="0.611765" style="stop-opacity:1; stop-color:#CFEAFE"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#BBE0FD"/>
+  </radialGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <rect class="fil0" width="12000" height="12000" rx="1583" ry="1537"/>
+  <g id="_2127273583984">
+   <g>
+    <rect class="fil1" x="4308" y="6992" width="3385" height="3150" rx="689" ry="916"/>
+    <circle class="fil1" cx="6009" cy="5889" r="1020"/>
+   </g>
+   <g>
+    <path class="fil1" d="M7254 5926l1180 0c504,0 916,413 916,916l0 1318c0,504 -412,916 -916,916l-499 0 0 -1262c0,-575 -469,-1045 -1043,-1047 215,-217 352,-513 362,-841z"/>
+    <path class="fil1" d="M7666 3804c563,0 1019,456 1019,1019 0,564 -456,1020 -1019,1020 -150,0 -291,-32 -419,-90 -43,-397 -273,-739 -601,-935 3,-560 458,-1014 1020,-1014z"/>
+   </g>
+   <g>
+    <path class="fil1" d="M3567 5926l1197 0c10,328 146,624 361,841l-12 0c-576,0 -1047,471 -1047,1047l0 1262 -499 0c-504,0 -917,-412 -917,-916l0 -1318c0,-503 413,-916 917,-916z"/>
+    <path class="fil1" d="M4352 3804c561,0 1017,454 1019,1014 -327,196 -558,538 -601,935 -127,58 -269,90 -418,90 -563,0 -1020,-456 -1020,-1020 0,-563 457,-1019 1020,-1019z"/>
+   </g>
+   <g>
+    <path class="fil1" d="M8907 4923l1177 0c504,0 916,412 916,916l0 1318c0,504 -412,916 -916,916l-492 0 0 -1325c0,-574 -469,-1044 -1043,-1047 202,-203 334,-475 358,-778z"/>
+    <path class="fil1" d="M9316 2800c563,0 1020,457 1020,1020 0,563 -457,1020 -1020,1020 -145,0 -282,-31 -407,-85 -23,-428 -262,-798 -610,-1004 35,-531 477,-951 1017,-951z"/>
+   </g>
+   <g>
+    <path class="fil1" d="M1916 4923l1194 0c24,303 156,575 358,778l-12 0c-576,0 -1047,472 -1047,1047l0 1325 -493 0c-504,0 -916,-412 -916,-916l0 -1318c0,-504 412,-916 916,-916z"/>
+    <path class="fil1" d="M2701 2800c540,0 982,420 1018,951 -349,205 -588,576 -611,1004 -125,55 -262,85 -407,85 -563,0 -1019,-457 -1019,-1020 0,-563 456,-1020 1019,-1020z"/>
+   </g>
+   <g>
+    <path class="fil1" d="M5269 3981l1479 0c-181,197 -299,452 -323,733 -130,-46 -270,-71 -416,-71 -146,0 -286,25 -417,71 -24,-281 -142,-536 -323,-733z"/>
+    <path class="fil1" d="M6009 1859c563,0 1019,456 1019,1019 0,563 -456,1020 -1019,1020 -563,0 -1020,-457 -1020,-1020 0,-563 457,-1019 1020,-1019z"/>
+   </g>
+  </g>
+ </g>
+</svg>
