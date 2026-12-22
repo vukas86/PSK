@@ -1,0 +1,769 @@
+/* ==========================================================================
+   ПСК ЧЕЛИК СМЕДЕРЕВО – СТИЛОВИ ЗА СТРАНИЦУ ГАЛЕРИЈА
+   ========================================================================== */
+
+:root {
+  --gal-primary: #72C1F0;
+  --gal-primary-dark: #4aa5dc;
+  --gal-primary-soft: #eaf5fd;
+  --gal-secondary: #06466B;
+  --gal-secondary-deep: #042e47;
+}
+
+.gallery-page {
+  background-color: #ffffff;
+}
+
+/* ==========================================================================
+   ХЕРО СЕКЦИЈА ГАЛЕРИЈЕ
+   ========================================================================== */
+
+.gallery-hero {
+  position: relative;
+  min-height: 410px;
+  padding: calc(var(--header-height) + 46px) 0 56px;
+  display: flex;
+  align-items: flex-end;
+  color: var(--color-white);
+  overflow: hidden;
+}
+
+.gallery-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.gallery-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.gallery-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(100deg, rgba(6, 70, 107, 0.9) 0%, rgba(6, 70, 107, 0.68) 52%, rgba(6, 70, 107, 0.35) 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(4, 46, 71, 0.72) 100%);
+}
+
+.gallery-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+}
+
+/* Breadcrumb */
+.breadcrumb-nav {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(114, 193, 240, 0.35);
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.breadcrumb-nav a {
+  color: #dff1fc;
+  transition: color var(--transition-fast);
+}
+
+.breadcrumb-nav a:hover {
+  color: var(--gal-primary);
+}
+
+.breadcrumb-sep {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.breadcrumb-current {
+  color: var(--color-white);
+  font-weight: 700;
+}
+
+.gallery-hero-title {
+  font-size: clamp(2.3rem, 4.6vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.08;
+  margin-bottom: 10px;
+  text-shadow: 0 4px 20px rgba(4, 46, 71, 0.45);
+}
+
+.gallery-hero-subtitle {
+  font-family: var(--font-script);
+  font-size: clamp(1.85rem, 3.4vw, 2.55rem);
+  font-weight: 700;
+  color: var(--gal-primary);
+  margin-bottom: 10px;
+  line-height: 1.15;
+}
+
+.gallery-hero-desc {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 640px;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   АРХИВА & ГЛАВНЕ КАТЕГОРИЈЕ
+   ========================================================================== */
+
+.archive-section {
+  background: linear-gradient(180deg, #ffffff 0%, var(--gal-primary-soft) 100%);
+  min-height: 520px;
+  padding-block: 56px 76px;
+}
+
+.archive-intro-bar {
+  margin-bottom: 30px;
+}
+
+.archive-heading {
+  font-size: clamp(1.45rem, 2.4vw, 1.95rem);
+  font-weight: 800;
+  color: var(--gal-secondary);
+  margin-bottom: 6px;
+}
+
+.archive-subheading {
+  color: var(--color-text-muted);
+  font-size: 0.96rem;
+}
+
+/* Три велике картице категорија */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.category-card {
+  position: relative;
+  height: 410px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--gal-secondary);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.category-card:hover {
+  transform: translateY(-7px);
+  box-shadow: var(--shadow-lg);
+}
+
+.category-card-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.category-card:hover .category-card-img {
+  transform: scale(1.06);
+}
+
+.category-card-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(6, 70, 107, 0.12) 0%,
+    rgba(6, 70, 107, 0.35) 45%,
+    rgba(4, 46, 71, 0.92) 100%
+  );
+  z-index: 1;
+}
+
+.category-count-pill {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  z-index: 2;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(6, 70, 107, 0.86);
+  border: 1px solid rgba(114, 193, 240, 0.45);
+  backdrop-filter: blur(6px);
+  color: var(--color-white);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.category-card-body {
+  position: relative;
+  z-index: 2;
+  padding: 26px 24px;
+  color: var(--color-white);
+}
+
+.category-card-title {
+  font-size: 1.65rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+  transition: transform var(--transition-fast);
+}
+
+.category-card:hover .category-card-title {
+  transform: translateY(-2px);
+}
+
+.category-card-desc {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.88);
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+
+.category-card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--gal-primary);
+  color: var(--gal-secondary-deep);
+  font-size: 0.86rem;
+  font-weight: 700;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.category-card:hover .category-card-cta {
+  background: #9ad4f6;
+}
+
+.category-card:hover .category-card-cta .arrow-shift {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   ПРИКАЗ КАТЕГОРИЈЕ: ФИЛТЕРИ, ГОДИНЕ И АЛБУМИ
+   ========================================================================== */
+
+.archive-toolbar {
+  background: var(--color-white);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.toolbar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.back-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--gal-primary-soft);
+  color: var(--gal-secondary);
+  font-weight: 700;
+  font-size: 0.88rem;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.back-pill-btn:hover {
+  background: #d4ecfc;
+  transform: translateX(-2px);
+}
+
+.category-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cat-tab-btn {
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--gal-secondary);
+  background: #f4f9fd;
+  border: 1px solid var(--color-border-light);
+  transition: all var(--transition-fast);
+}
+
+.cat-tab-btn:hover {
+  border-color: var(--gal-primary);
+  background: var(--gal-primary-soft);
+}
+
+.cat-tab-btn.active {
+  background: var(--gal-secondary);
+  color: var(--color-white);
+  border-color: var(--gal-secondary);
+}
+
+.toolbar-filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.year-filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.year-pill-btn {
+  padding: 7px 15px;
+  border-radius: var(--radius-pill);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--gal-secondary);
+  background: var(--gal-primary-soft);
+  transition: all var(--transition-fast);
+}
+
+.year-pill-btn:hover {
+  background: #c9e7fb;
+}
+
+.year-pill-btn.active {
+  background: var(--gal-primary);
+  color: var(--gal-secondary-deep);
+  box-shadow: 0 4px 12px rgba(114, 193, 240, 0.35);
+}
+
+.album-search-box {
+  position: relative;
+  width: min(320px, 100%);
+}
+
+.album-search-box svg {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 17px;
+  color: var(--color-text-muted);
+}
+
+.album-search-box input {
+  width: 100%;
+  padding: 10px 14px 10px 38px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--color-border-light);
+  font-family: inherit;
+  font-size: 0.88rem;
+  color: var(--gal-secondary);
+  background: #f9fcff;
+}
+
+/* Групе албума по годинама */
+.albums-by-year {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.year-group-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.year-badge-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--gal-secondary);
+  padding: 4px 18px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, #dff1fd 0%, #bfe3fb 100%);
+}
+
+.year-group-line {
+  flex: 1;
+  height: 1.5px;
+  background: var(--color-border-light);
+}
+
+.year-group-count {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-text-muted);
+}
+
+.albums-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+/* Картица албума */
+.album-card {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border-light);
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.album-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.album-card-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--gal-primary-soft);
+}
+
+.album-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.album-card:hover .album-card-media img {
+  transform: scale(1.06);
+}
+
+.album-year-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background: rgba(6, 70, 107, 0.88);
+  color: var(--color-white);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.album-photo-count {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  background: rgba(4, 46, 71, 0.84);
+  backdrop-filter: blur(4px);
+  color: var(--color-white);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.album-photo-count svg {
+  width: 15px;
+  height: 15px;
+  color: var(--gal-primary);
+}
+
+.album-card-body {
+  padding: 18px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.album-card-date {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--gal-primary-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.album-card-title {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--gal-secondary);
+  line-height: 1.35;
+}
+
+.album-card-footer {
+  margin-top: auto;
+  padding-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--gal-secondary);
+}
+
+.album-card:hover .album-card-footer .arrow-shift {
+  transform: translateX(4px);
+}
+
+.empty-state-box {
+  background: var(--color-white);
+  border: 1px dashed var(--gal-primary);
+  border-radius: var(--radius-md);
+  padding: 36px 24px;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.load-more-wrap {
+  margin-top: 34px;
+  display: flex;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   ПРИКАЗ ПОЈЕДИНАЧНОГ АЛБУМА И ФОТОГРАФИЈА
+   ========================================================================== */
+
+.album-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.share-album-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  border: 1.5px solid var(--gal-primary);
+  color: var(--gal-secondary);
+  font-weight: 700;
+  font-size: 0.86rem;
+  transition: background-color var(--transition-fast);
+}
+
+.share-album-btn svg {
+  width: 16px;
+  height: 16px;
+}
+
+.share-album-btn:hover {
+  background: var(--gal-primary-soft);
+}
+
+.album-info-card {
+  background: linear-gradient(135deg, #dff1fd 0%, #c8e7fc 100%);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px;
+  margin-bottom: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.album-info-card h2 {
+  font-size: clamp(1.4rem, 2.5vw, 1.95rem);
+  font-weight: 800;
+  color: var(--gal-secondary);
+  margin-bottom: 6px;
+}
+
+.album-info-card p {
+  color: var(--gal-secondary-deep);
+  font-size: 0.95rem;
+  max-width: 700px;
+}
+
+.album-info-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.album-meta-chip {
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  color: var(--gal-secondary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(6, 70, 107, 0.08);
+}
+
+/* Мрежа фотографија унутар албума */
+.photos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.photo-tile {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--gal-primary-soft);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.photo-tile:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.photo-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.photo-tile:hover img {
+  transform: scale(1.06);
+}
+
+.photo-tile-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 45%, rgba(6, 70, 107, 0.82) 100%);
+  opacity: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 12px;
+  color: var(--color-white);
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: opacity var(--transition-fast);
+}
+
+.photo-tile:hover .photo-tile-overlay,
+.photo-tile:focus-visible .photo-tile-overlay {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   LIGHTBOX (СА БРОЈАЧЕМ И ДОДИРНИМ ПРЕВЛАЧЕЊЕМ)
+   ========================================================================== */
+
+.archive-lightbox {
+  background: rgba(4, 24, 38, 0.94);
+  flex-direction: column;
+}
+
+.lightbox-topbar {
+  position: fixed;
+  top: 0;
+  inset-inline: 0;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.lightbox-topbar > * {
+  pointer-events: auto;
+}
+
+.lightbox-counter {
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.14);
+  color: var(--color-white);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.archive-lightbox .lightbox-close {
+  position: static;
+}
+
+/* ==========================================================================
+   РЕСПОНЗИВНИ ПРИКАЗ
+   ========================================================================== */
+
+/* Таблет (768px - 1023px) */
+@media (max-width: 1023px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .albums-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .photos-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Мобилни телефон (до 767px) */
+@media (max-width: 767px) {
+  .gallery-hero {
+    min-height: 340px;
+    padding: calc(var(--header-height) + 28px) 0 40px;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .category-card {
+    height: 320px;
+  }
+
+  .albums-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photos-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .album-search-box {
+    width: 100%;
+  }
+}

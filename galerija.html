@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="sr-Cyrl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/">
+  <title>Галерија | ПСК Челик Смедерево</title>
+  <meta name="description" content="Дигитална архива фотографија ПСК Челик Смедерево – оријентиринг, планинарење и алпинизам по годинама и акцијама.">
+  <meta name="keywords" content="ПСК Челик Смедерево, галерија, планинарење, оријентиринг, алпинизам, архива фотографија">
+
+  <!-- Open Graph / SEO -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Галерија | ПСК Челик Смедерево">
+  <meta property="og:description" content="Успеси, успони и авантуре које памтимо. Прегледајте албуме по категоријама и годинама.">
+  <meta property="og:locale" content="sr_RS">
+
+  <!-- Google Fonts са подршком за српску ћирилицу -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body class="gallery-page">
+
+  <!-- ================= ХЕДЕР И НАВИГАЦИЈА ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="ПСК Челик Смедерево - Почетна">
+        <img
+          src="icons/logo-header.svg"
+          alt="ПСК Челик Смедерево лого"
+          class="brand-logo-img"
+        >
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Главна навигација">
+        <ul class="nav-list">
+          <li><a href="index.html#pocetna" class="nav-link">Почетна</a></li>
+          <li><a href="index.html#o-nama" class="nav-link">О нама</a></li>
+          <li><a href="index.html#akcije" class="nav-link">Акције</a></li>
+          <li><a href="index.html#aktivnosti" class="nav-link">Активности</a></li>
+          <li><a href="galerija.html" class="nav-link active" aria-current="page">Галерија</a></li>
+          <li><a href="index.html#clanstvo" class="nav-link">Чланство</a></li>
+          <li><a href="index.html#kontakt" class="nav-link">Контакт</a></li>
+        </ul>
+
+        <div class="mobile-nav-extras">
+          <div class="social-links">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Фејсбук">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Инстаграм">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <div class="social-links desktop-only">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Фејсбук">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Инстаграм">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+        </div>
+
+        <button type="button" class="search-toggle-btn" id="headerSearchFocusBtn" aria-label="Претражи албуме">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7.5"/>
+            <path d="M20 20l-3.8-3.8"/>
+          </svg>
+        </button>
+
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Отвори мени" aria-expanded="false" aria-controls="mainNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ХЕРО СЕКЦИЈА ГАЛЕРИЈЕ ================= -->
+    <section class="gallery-hero" id="galleryHero">
+      <div class="gallery-hero-bg">
+        <img
+          src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85"
+          alt="Планинари на гребену у планинском амбијенту"
+          id="heroBgImg"
+          data-fallback="hero"
+        >
+        <div class="gallery-hero-overlay"></div>
+      </div>
+
+      <div class="container gallery-hero-content">
+        <!-- Дискретан breadcrumb -->
+        <nav class="breadcrumb-nav" id="breadcrumbNav" aria-label="Путања странице">
+          <a href="index.html">Почетна</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <span class="breadcrumb-current">Галерија</span>
+        </nav>
+
+        <h1 class="gallery-hero-title" id="heroTitle">Галерија</h1>
+        <p class="gallery-hero-subtitle" id="heroSubtitle">Успеси, успони и авантуре које памтимо.</p>
+        <p class="gallery-hero-desc" id="heroDesc">
+          Завирите у нашу архиву планинарских акција, оријентиринга и алпинистичких подухвата.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= ДИНАМИЧКИ САДРЖАЈ АРХИВЕ ================= -->
+    <section class="section archive-section" id="archiveContainer">
+      <div class="container">
+        <!-- Панел са категоријама (почетни приказ /galerija) -->
+        <div id="categoriesView">
+          <div class="archive-intro-bar">
+            <div>
+              <h2 class="archive-heading">Истражите архиву по дисциплинама</h2>
+              <p class="archive-subheading">Изаберите категорију да бисте прегледали албуме организоване по годинама и појединачним акцијама.</p>
+            </div>
+          </div>
+
+          <div class="categories-grid" id="categoriesGrid"></div>
+        </div>
+
+        <!-- Панел категорије са албумима по годинама (/galerija/{kategorija}) -->
+        <div id="categoryDetailView" hidden>
+          <div class="archive-toolbar">
+            <div class="toolbar-top">
+              <button type="button" class="back-pill-btn" id="backToCategoriesBtn">
+                <span aria-hidden="true">←</span>
+                <span>Све категорије</span>
+              </button>
+
+              <div class="category-switcher" id="categorySwitcher" aria-label="Брза промена категорије"></div>
+            </div>
+
+            <div class="toolbar-filters">
+              <div class="year-filter-group" id="yearFilterGroup" role="group" aria-label="Филтрирање албума по годинама"></div>
+
+              <div class="album-search-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7.5"/>
+                  <path d="M20 20l-3.8-3.8"/>
+                </svg>
+                <input
+                  type="search"
+                  id="albumSearchInput"
+                  placeholder="Претражи албуме по називу..."
+                  aria-label="Претражи албуме по називу"
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="albums-by-year" id="albumsByYearContainer"></div>
+
+          <div class="load-more-wrap" id="loadMoreWrap" hidden>
+            <button type="button" class="btn btn-primary" id="loadMoreBtn">
+              <span>Прикажи још</span>
+              <span class="arrow-shift" aria-hidden="true">↓</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Панел појединачног албума (/galerija/{kategorija}/{godina}/{slug}) -->
+        <div id="albumDetailView" hidden>
+          <div class="album-top-bar">
+            <button type="button" class="back-pill-btn" id="backToCategoryBtn">
+              <span aria-hidden="true">←</span>
+              <span id="backToCategoryLabel">Назад на албуме</span>
+            </button>
+
+            <button type="button" class="share-album-btn" id="shareAlbumBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+              </svg>
+              <span id="shareAlbumText">Подели албум</span>
+            </button>
+          </div>
+
+          <div class="album-info-card" id="albumInfoCard"></div>
+
+          <div class="photos-grid" id="albumPhotosGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= ФУТЕР (ИСТИ КАО НА ПОЧЕТНОЈ) ================= -->
+  <footer class="site-footer">
+    <div class="footer-decor-bg" aria-hidden="true">
+      <svg viewBox="0 0 1440 180" preserveAspectRatio="none">
+        <path fill="#3885be" fill-opacity="0.22" d="M840,180L980,75L1080,125L1210,40L1350,120L1440,65L1440,180Z"/>
+        <path fill="#0b3a63" fill-opacity="0.55" d="M760,180L890,105L1010,145L1140,70L1280,140L1440,85L1440,180Z"/>
+        <g fill="#061d34">
+          <polygon points="940,180 956,120 972,180"/>
+          <polygon points="985,180 1008,95 1031,180"/>
+          <polygon points="1040,180 1060,115 1080,180"/>
+          <polygon points="1115,180 1142,80 1169,180"/>
+          <polygon points="1180,180 1205,110 1230,180"/>
+          <polygon points="1245,180 1275,75 1305,180"/>
+          <polygon points="1315,180 1340,105 1365,180"/>
+          <polygon points="1375,180 1405,82 1435,180"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="container relative-z">
+      <div class="footer-main">
+        <a href="index.html" class="footer-logo" aria-label="ПСК Челик Смедерево">
+          <img
+            src="icons/logo-footer.svg"
+            alt="ПСК Челик Смедерево лого"
+            class="footer-logo-img"
+            loading="lazy"
+          >
+        </a>
+
+        <div class="footer-divider" aria-hidden="true"></div>
+
+        <div class="footer-center">
+          <p class="footer-slogan">Планине су наш живот!</p>
+          <nav class="footer-nav" aria-label="Навигација у подножју">
+            <a href="index.html#pocetna">Почетна</a>
+            <a href="index.html#o-nama">О нама</a>
+            <a href="index.html#akcije">Акције</a>
+            <a href="index.html#aktivnosti">Активности</a>
+            <a href="galerija.html">Галерија</a>
+            <a href="index.html#clanstvo">Чланство</a>
+            <a href="index.html#kontakt">Контакт</a>
+          </nav>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">© 2026 ПСК Челик Смедерево. Сва права задржана.</p>
+
+        <div class="footer-socials">
+          <span>Пратите нас:</span>
+          <div class="social-links social-links-light">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Фејсбук">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Инстаграм">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ДУГМЕ НАЗАД НА ВРХ -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Назад на врх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- ================= МОДЕРНИ LIGHTBOX ================= -->
+  <div class="lightbox-backdrop archive-lightbox" id="archiveLightbox" role="dialog" aria-modal="true" aria-label="Преглед фотографије" hidden>
+    <div class="lightbox-topbar">
+      <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Затвори приказ">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Претходна фотографија">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 18l-6-6 6-6"/>
+      </svg>
+    </button>
+
+    <figure class="lightbox-figure" id="lightboxSwipeArea">
+      <img src="" alt="" id="lightboxImg">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Следећа фотографија">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18l6-6-6-6"/>
+      </svg>
+    </button>
+  </div>
+
+  <script src="gallery-data.js"></script>
+  <script src="gallery.js"></script>
+</body>
+</html>
